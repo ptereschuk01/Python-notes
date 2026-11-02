@@ -1,15 +1,27 @@
-# Python Practice
+# Python OOP und Entwurfsmuster
 
-This repository contains practical examples and exercises in Python.  
-It includes a variety of Python code to practice syntax, logic, data structures, and basic algorithms.
+Kompakte Codebeispiele zu objektorientierter Programmierung und Anwendungskonfiguration. Die Notebooks verdeutlichen konkrete Entwurfsentscheidungen und typische Fehlerfälle.
 
-The files in the repository include small programs and examples created during the process of learning Python — from simple tasks to more practical exercises.
+## Beispiele
 
-This repository serves as a place for:
-- practicing Python programming,
-- collecting examples and exercises,
-- demonstrating skills in the language and core Python libraries.
+### Abstrakte Klassen
 
-The repository is useful as:
-- a reference for helpful examples,
-- a portfolio of beginner-level Python projects.
+[Notebook öffnen](Python_OOP_Abstract_Class_example_without_and_with.ipynb)
+
+Vergleich einer einfachen Basisklasse mit einer abstrakten Klasse auf Basis von `abc.ABC` und `@abstractmethod`. Ein Zahlungsbeispiel zeigt, wie eine fehlende Implementierung unbemerkt bleiben kann und wie abstrakte Methoden die Instanziierung unvollständiger Unterklassen verhindern.
+
+Einzelne Zellen erzeugen absichtlich Fehler, um das jeweilige Verhalten zu demonstrieren. Das Notebook wird deshalb abschnittsweise betrachtet.
+
+### Gemeinsame Anwendungskonfiguration
+
+[Notebook öffnen](Python_OOP_Singleton_Pattern_app_config.ipynb)
+
+Ein Singleton-Beispiel mit `__new__` zeigt, wie mehrere Referenzen auf dasselbe Konfigurationsobjekt zugreifen und Änderungen gemeinsam sichtbar werden.
+
+## Einordnung
+
+Die Beispiele dienen als technische Referenz und zur Veranschaulichung von Sprach- und Entwurfskonzepten. Sie sind bewusst klein gehalten und stellen keine vollständige Anwendung dar.
+
+**Werkzeuge:** Python · Jupyter Notebook
+
+[Analytische Projekte und SQL-Portfolio](https://github.com/ptereschuk01)
